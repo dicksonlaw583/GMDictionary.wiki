@@ -2,7 +2,7 @@
 
 A dictionary optimized for checking the existing of a word in a list.
 
-## Constructors:
+## Constructors
 
 - `new CheckWordDictionary()`: Create a blank new dictionary.
 - `new CheckWordDictionary(source)`: Create a new dictionary with the given source loaded into it.
