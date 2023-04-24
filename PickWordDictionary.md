@@ -15,7 +15,7 @@ A dictionary optimized for picking random words from a list.
     - If source is an array: Load from each file in the array.
     - If source is a struct: Load from each file in the struct's keys where the corresponding value is true.
 - `pick()`: Return a random word from the dictionary.
-- `pickN(n, <largeMode>`: Return an array of `n` random unique words from the dictionary.
+- `pickN(n, [largeMode])`: Return an array of `n` random unique words from the dictionary.
     - If largeMode is false **(default)**: Pick `n` times randomly from the dictionary and re-pick on duplication.
     - If largeMode is true: Shuffle a copy of the dictionary's inner data, and pick the first `n` words.
 
